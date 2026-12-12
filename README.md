@@ -21,4 +21,4 @@ These are what I've built since transitioning from manual data work to AI orches
 - **Read the terms before any API.** 接任何 API 前先读官方条款。
 - **Fewer but right.** 宁缺毋滥：宁可 1 个对的结果，也不要 5 个差不多的。
 
-📫 X: [@KlenexxPM_with_Ai](https://x.com/KlenexxPM_with_Ai)
+📫 X: [@KlenexxPM_with_Ai](https://x.com/Rai29383901)
